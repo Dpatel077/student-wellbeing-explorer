@@ -51,6 +51,10 @@ The access date records project use; it is not a collection date. Sampling metho
 
 The dashboard uses JavaScript for interaction and calculations, HTML and CSS for the interface, and SVG for charts. Node.js prepares the static website and runs the existing calculation checks. The professor's *Sample ASCI 2000 Final Project Report: Data Visualization of Diamond Prices* informed this report's organization: begin with a problem, document the data, explain each graph, and connect the findings to the question.
 
+Design and development: **Deep Patel**, ASCI 2000 final project. OpenAI ChatGPT provided coding, design, and writing assistance. The signature uses script fonts installed on the visitor's device; no font files are bundled. The dashboard renders its charts and icons directly as SVG without external chart or icon libraries.
+
+Copyright © 2026 Deep Patel for the original dashboard design and code. The supplied dataset is credited to **harishyadav0506 on Kaggle**; the course report example is credited to **Pei Pei** in the references below. Third-party datasets and reference materials retain their respective rights and terms; the dashboard's copyright notice does not grant rights to those materials.
+
 The figures below are PNG exports from this dashboard, using the supplied file. Their settings are documented beside each example. They are static illustrations; the dashboard is the place to change filters and explore alternatives.
 
 ## 3 Data Directory and Preparation

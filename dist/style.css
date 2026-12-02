@@ -50,9 +50,7 @@ input::placeholder{color:var(--muted);opacity:.85}
 .sidebar nav button[aria-current=page]{background:#1d4a58;color:#8cf0da;box-shadow:inset 3px 0 #59d6bc}
 .sidebar-link{font-weight:500;border:0;padding:8px 0;color:#94b9ca;background:transparent;font-size:.75rem}
 .sidebar footer{margin-top:auto;padding:55px 14px 0;color:#a4bccd}
-.course-label{font-size:.75rem;font-weight:700;letter-spacing:.08em;color:#d8e6ee}
 .sidebar footer p{font-size:.8125rem;margin:12px 0 15px;line-height:1.6}
-.version{font-size:.6875rem;color:#87a1b6}
 .main-shell{min-width:0}
 .topbar{background:var(--surface);border-bottom:1px solid var(--line);min-height:74px;padding:16px 34px;display:flex;justify-content:space-between;align-items:center;gap:20px}
 .breadcrumbs{font-size:.8125rem;color:var(--muted)}
@@ -371,11 +369,11 @@ body{background:#fff}
 /* Explorer 3: an airy analytics workspace with cool blue-grey surfaces, muted teal and selective amber highlights. */
 .sidebar{background:var(--sidebar);color:var(--text);border-right:1px solid var(--line)}
 .brand{color:var(--text)}
-.brand small,.nav-label,.sidebar footer,.version,.sidebar nav button{color:var(--muted)}
+.brand small,.nav-label,.sidebar footer,.sidebar nav button{color:var(--muted)}
 .sidebar nav button:hover{background:var(--surface-alt);color:var(--text)}
 .sidebar nav button[aria-current=page]{background:var(--accent-soft);color:var(--accent);box-shadow:none}
 .sidebar{color:var(--sidebar-text);border-right-color:var(--sidebar)}
-.sidebar .brand,.sidebar .brand small,.sidebar .nav-label,.sidebar footer,.sidebar .version,.sidebar .course-label,.sidebar nav button,.sidebar .sidebar-link{color:var(--sidebar-text)}
+.sidebar .brand,.sidebar .brand small,.sidebar .nav-label,.sidebar footer,.sidebar nav button,.sidebar .sidebar-link{color:var(--sidebar-text)}
 .sidebar nav button:hover{background:var(--sidebar-hover);color:var(--sidebar-text)}
 .sidebar nav button[aria-current=page]{background:var(--sidebar-active);color:var(--sidebar-active-text);box-shadow:inset 3px 0 var(--highlight)}
 .sidebar .sidebar-source{background:var(--sidebar-hover);border-color:#ffffff18}
@@ -397,7 +395,7 @@ button:hover{border-color:var(--accent)}
 .nav-label{font-size:.6875rem}
 .sidebar{position:sticky;top:0;height:100vh;overflow:auto}
 .sidebar footer{padding-top:35px}
-.sidebar footer,.course-label{color:var(--muted)}
+.sidebar footer{color:var(--muted)}
 .sidebar-source{border:1px solid var(--line);background:var(--surface-alt);border-radius:14px;padding:16px;margin:28px 7px 0}
 .sidebar-source>span{display:block;font-size:.6875rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:8px}
 .sidebar-source strong{font-size:.875rem}
@@ -560,10 +558,23 @@ to{opacity:1;transform:translateY(0)}
 }
 
 
-.sidebar footer{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.version{font-size:.6875rem}
+.sidebar .creator-signature{display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:28px 12px 8px;color:var(--sidebar-text)}
+.creator-label{font-size:.625rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+.signature{font-family:"Segoe Script","Snell Roundhand","Brush Script MT",cursive;font-size:1.75rem;font-weight:400;line-height:1.5;letter-spacing:-.045em;white-space:nowrap}
+.creator-signature .signature{position:relative;display:inline-block;padding:0 6px 7px 0;color:var(--sidebar-active-text);transform:rotate(-5deg);transform-origin:left center}
+.creator-signature .signature::after{content:"";position:absolute;left:3px;right:-1px;bottom:6px;height:9px;border-bottom:1.5px solid var(--highlight);border-radius:0 0 60% 45%;transform:rotate(-3deg)}
+.page-footer{flex-wrap:wrap}
+.footer-copyright{display:flex;flex-direction:column;gap:5px;min-width:0}
+.footer-source a{color:inherit;text-underline-offset:3px}
+.mobile-signature{display:none;color:var(--accent)}
+.credits-note{margin-top:18px;padding-top:18px;border-top:1px solid var(--line)}
+
+@media(min-width:651px) and (max-width:900px){.creator-signature .signature{font-size:1.4rem}
+}
 
 @media(max-width:650px){.sidebar>.nav-label,.sidebar footer{display:none}
+.mobile-signature{display:block;font-size:1.65rem;margin-bottom:3px}
+.page-footer{align-items:flex-end;gap:14px}
 }
 
 /* Color draws attention to figures while labels preserve their meaning. */
